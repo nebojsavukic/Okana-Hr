@@ -219,7 +219,8 @@
   /* ---------- Link-in-Bio: Standort, Schnellkontakt ---------- */
   .loc{display:flex;align-items:center;gap:8px;margin:-12px 0 26px;font-size:14.5px;font-weight:500;color:var(--slate-500)}
   .loc::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(2,132,199,.14)}
-  .quick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:26px 0 0;padding:0;list-style:none}
+  .quick{display:flex;gap:10px;margin:26px 0 0;padding:0;list-style:none}
+  .quick li{flex:1 1 0;min-width:0}
   .quick a{
     display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
     min-height:68px;padding:10px 6px;border:1px solid var(--slate-200);border-radius:var(--radius-cta);
@@ -481,10 +482,10 @@ var CONTACT = {
   org:      'Okana-HR GmbH',
   city:     'Graz',
   web:      'https://okana-hr.at',
-  email:    'PLATZHALTER@okana-hr.at',                   /* TODO: echte E-Mail */
-  phone:    '',                                          /* TODO: z. B. '+43 316 000000' */
-  linkedin: 'https://www.linkedin.com/in/PLATZHALTER',   /* TODO */
-  xing:     'https://www.xing.com/profile/PLATZHALTER',  /* TODO */
+  email:    'office@okana-hr.at',
+  phone:    '',                                          /* optional, z. B. '+43 660 000 00 00' */
+  linkedin: '',   /* TODO: LinkedIn-Profil-URL eintragen */
+  xing:     '',   /* TODO: XING-Profil-URL eintragen */
   booking:  ''   /* optional: Calendly/MS-Bookings-Link; sonst E-Mail-Anfrage */
 };
 
