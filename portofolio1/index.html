@@ -3,9 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Elvir Okanović — Strategische Leitung | Okana-HR</title>
-<meta name="description" content="Elvir Okanović, Strategische Leitung bei Okana-HR: strategische Führung, zukunftsorientierte Vision und nachhaltiges Wachstum für Österreichs Gesundheitseinrichtungen.">
+<title>Elvir Okanović — Strategische Leitung | Okana-HR GmbH</title>
+<meta name="description" content="Elvir Okanović, Strategische Leitung bei Okana-HR GmbH, Graz: langfristige Personalstrategien für Kliniken und Pflegeeinrichtungen in ganz Österreich – mit rechtssicherer Nostrifikation und All-in-One-Onboarding.">
 <meta name="theme-color" content="#0F172A">
+<meta property="og:title" content="Elvir Okanović — Strategische Leitung | Okana-HR GmbH">
+<meta property="og:description" content="Elvir Okanović, Strategische Leitung bei Okana-HR GmbH, Graz: langfristige Personalstrategien für Kliniken und Pflegeeinrichtungen in ganz Österreich – mit rechtssicherer Nostrifikation und All-in-One-Onboarding.">
+<meta property="og:type" content="profile">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;800&display=swap" rel="stylesheet">
@@ -212,6 +215,113 @@
     .stage-meta{font-size:11px}
   }
 
+  
+  /* ---------- Link-in-Bio: Standort, Schnellkontakt ---------- */
+  .loc{display:flex;align-items:center;gap:8px;margin:-12px 0 26px;font-size:14.5px;font-weight:500;color:var(--slate-500)}
+  .loc::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(2,132,199,.14)}
+  .quick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:26px 0 0;padding:0;list-style:none}
+  .quick a{
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
+    min-height:68px;padding:10px 6px;border:1px solid var(--slate-200);border-radius:var(--radius-cta);
+    font-size:12.5px;font-weight:600;color:var(--slate-900);text-decoration:none;text-align:center;line-height:1.2;
+    transition:border-color .3s ease,color .3s ease,background-color .3s ease;
+  }
+  .quick a svg{color:var(--accent)}
+  .quick a:hover{border-color:rgba(2,132,199,.42);background:#F8FBFE}
+  .cta-block{display:flex;justify-content:center;width:100%}
+
+  /* ---------- Mission ---------- */
+  .quote{
+    position:relative;margin:clamp(44px,6vw,72px) 0 0;padding:30px 26px 28px;
+    border-radius:var(--radius-card);background:var(--slate-900);color:#E2E8F0;overflow:hidden;
+  }
+  .quote::before{
+    content:"\201C";position:absolute;right:20px;top:-6px;font-size:120px;font-weight:800;line-height:1;
+    color:rgba(2,132,199,.28);pointer-events:none;
+  }
+  .quote blockquote{margin:0;padding-right:28px;position:relative;font-size:clamp(21px,2.2vw,26px);font-weight:800;line-height:1.3;letter-spacing:-0.015em;color:#fff}
+  .quote blockquote em{font-style:normal;color:#7DD3FC}
+  .quote figcaption{margin-top:16px;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(226,232,240,.6)}
+
+  /* ---------- Kernkompetenzen ---------- */
+  .pillar{position:relative}
+  .pillar .num{display:block;font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--accent);margin-bottom:10px}
+  .pillar.feat{border:0;background:linear-gradient(160deg,#0369A1 0%,#0284C7 100%);color:#fff;box-shadow:0 18px 40px rgba(2,132,199,.24)}
+  .pillar.feat h3{color:#fff;font-size:19px}
+  .pillar.feat p{color:rgba(255,255,255,.9)}
+  .pillar.feat .num{color:#BAE6FD}
+  .pillar .badge{display:inline-block;margin-bottom:10px;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.16);font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+  .ticks{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+  .ticks li{display:flex;gap:10px;align-items:flex-start;font-size:15px;font-weight:500;line-height:1.45}
+  .ticks svg{flex:none;margin-top:3px;color:#BAE6FD}
+
+  /* ---------- Werdegang ---------- */
+  .timeline{list-style:none;margin:30px 0 0;padding:0;position:relative}
+  .timeline::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--slate-200);border-radius:2px}
+  .timeline li{position:relative;padding:0 0 30px 34px}
+  .timeline li:last-child{padding-bottom:0}
+  .timeline li::before{content:"";position:absolute;left:0;top:6px;width:16px;height:16px;border-radius:50%;background:#fff;border:2px solid var(--slate-200)}
+  .timeline li.now::before{border-color:var(--accent);background:var(--accent);box-shadow:0 0 0 5px rgba(2,132,199,.15)}
+  .tl-when{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--slate-500)}
+  .timeline li.now .tl-when{color:var(--accent)}
+  .tl-org{margin:4px 0 2px;font-size:19px;font-weight:800;letter-spacing:-0.01em;color:var(--slate-900)}
+  .tl-role{margin:0 0 8px;font-size:15px;font-weight:600;color:var(--accent-dark)}
+  .timeline p.tl-text{margin:0;font-size:15.5px}
+  .note{margin:30px 0 0;padding:18px 20px;border-left:3px solid var(--accent);background:var(--slate-100);border-radius:0 12px 12px 0;font-size:15.5px;color:var(--slate-900);font-weight:500}
+
+  /* ---------- Kontakt ---------- */
+  .contact{padding:30px 24px;border-radius:var(--radius-card);background:var(--slate-100)}
+  .contact .cta-row{margin-top:24px}
+  .links{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:10px}
+  .links a{
+    display:flex;align-items:center;gap:14px;padding:14px 16px;background:#fff;border:1px solid var(--slate-200);
+    border-radius:var(--radius-cta);text-decoration:none;color:var(--slate-900);font-weight:600;font-size:15.5px;
+    transition:border-color .3s ease,transform .3s ease;
+  }
+  .links a:hover{border-color:rgba(2,132,199,.42);transform:translateX(2px)}
+  .links a svg{flex:none;color:var(--accent)}
+  .links a small{display:block;font-size:12.5px;font-weight:500;color:var(--slate-500);word-break:break-all}
+  .links a .chev{margin-left:auto;color:var(--slate-500)}
+  .footer a{color:var(--slate-500)}
+  [hidden]{display:none !important}
+
+  /* ---------- Sticky-Bar (nur mobil) ---------- */
+  .sticky{display:none}
+  @media (max-width:900px){
+    .stage{height:54vh;height:54dvh;min-height:380px}
+    .panel{padding-bottom:120px}
+    .sticky{
+      display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;
+      padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+      background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+      border-top:1px solid var(--slate-200);
+      transform:translateY(110%);transition:transform .45s cubic-bezier(.22,1,.36,1);
+    }
+    .sticky.show{transform:none}
+    .sticky .cta{flex:1;justify-content:center;padding:14px 18px;box-shadow:none}
+    .sticky .icon-btn{display:flex;align-items:center;justify-content:center;width:52px;border:1px solid var(--slate-200);border-radius:var(--radius-cta);color:var(--accent);background:#fff}
+    .cta-row .cta{flex:1 1 auto;justify-content:center}
+  }
+  @media (max-width:360px){ .quick a{font-size:11.5px} }
+
+  /* ---------- Sprachwahl ---------- */
+  .lang{
+    position:fixed;top:calc(14px + env(safe-area-inset-top));right:14px;z-index:40;
+    display:flex;gap:2px;padding:4px;border-radius:999px;
+    background:rgba(15,23,42,.62);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+    border:1px solid rgba(226,232,240,.18);box-shadow:0 8px 24px rgba(0,0,0,.22);
+  }
+  .lang button{
+    appearance:none;border:0;cursor:pointer;min-width:40px;height:32px;padding:0 10px;border-radius:999px;
+    background:transparent;color:rgba(226,232,240,.78);font:700 12.5px/1 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:.08em;
+    transition:background-color .25s ease,color .25s ease;
+  }
+  .lang button:hover{color:#fff}
+  .lang button[aria-pressed="true"]{background:var(--accent);color:#fff}
+  .lang button:focus-visible{outline:3px solid rgba(125,211,252,.7);outline-offset:2px}
+  .panel{transition:opacity .22s ease}
+  .panel.swap{opacity:.25}
+
   @media (prefers-reduced-motion:reduce){
     *{animation-duration:.001ms !important;transition-duration:.001ms !important}
     .rv{opacity:1;transform:none}
@@ -220,108 +330,126 @@
 </head>
 <body>
 
+<div class="lang" role="group" aria-label="Sprache · Language · Jezik">
+  <button type="button" data-lang="de" lang="de" aria-pressed="true" title="Deutsch">DE</button>
+  <button type="button" data-lang="en" lang="en" aria-pressed="false" title="English">EN</button>
+  <button type="button" data-lang="sr" lang="sr" aria-pressed="false" title="Srpski">SR</button>
+</div>
+
 <div class="shell">
 
   <main class="panel">
 
-    <p class="eyebrow rv">Okana-HR · Strategische Leitung</p>
+    <p class="eyebrow rv"><span data-i18n="eyebrow">Okana-HR GmbH · okana-hr.at</span></p>
 
     <h1 class="rv">Elvir Okanović</h1>
 
-    <p class="role rv">Strategische Leitung — <em>Okana-HR</em></p>
+    <p class="role rv"><span data-i18n="role">Strategische Leitung — <em>Okana-HR GmbH</em></span></p>
+    <p class="loc rv"><span data-i18n="loc">Graz, Steiermark · österreichweit tätig</span></p>
 
-    <p class="lead rv">
-      Ich verantworte die strategische Führung von Okana-HR: den Ausbau unseres Partnernetzwerks
-      österreichischer Gesundheitseinrichtungen und die langfristige Ausrichtung der Agentur auf
-      einen Arbeitsmarkt, der sich schneller verändert als die Strukturen, die ihn tragen.
-    </p>
+    <p class="lead rv"><span data-i18n="lead">Ich bin kein klassischer Recruiter. Ich baue mit Kliniken, Pflegeheimen und Gesundheitseinrichtungen Personalstrukturen auf, die bleiben — von der Bedarfsanalyse bis zur Integration.</span></p>
 
-    <p class="rv">
-      Personalgewinnung im Gesundheitswesen ist keine Frage einzelner Besetzungen. Sie ist eine Frage
-      der Planung über Jahre — Fachkräftebedarf, Anerkennungsverfahren, Integration, Bindung.
-      Meine Arbeit setzt dort an, wo Recruiting aufhört: bei der Frage, wie eine Einrichtung in fünf
-      Jahren aufgestellt sein will, und welche Schritte heute dafür nötig sind.
-    </p>
-
-    <div class="cta-row rv">
-      <a class="cta" href="https://okana-hr.at" target="_blank" rel="noopener">
-        Gespräch vereinbaren
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg>
-      </a>
-      <a class="cta-ghost" href="https://okana-hr.at" target="_blank" rel="noopener">okana-hr.at</a>
+    <div class="cta-row rv" id="heroCta">
+      <a class="cta" data-link="book" href="#kontakt"><span data-i18n="cta1">Gespräch vereinbaren</span> <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <a class="cta-ghost" href="#kontakt"><span data-i18n="ctaGhost">Alle Kontaktwege</span></a>
     </div>
 
-    <ul class="pillars rv">
-      <li class="pillar">
-        <h3>Strategische Führung</h3>
-        <p>Klare Prioritäten statt Aktionismus: Ich führe Okana-HR entlang messbarer Ziele und einer Struktur, die auch dann trägt, wenn der Markt sich dreht.</p>
-      </li>
-      <li class="pillar">
-        <h3>Zukunftsorientierte Vision</h3>
-        <p>Wir planen für den Bedarf von übermorgen — mit Blick auf Demografie, Ausbildungswege und die Berufsbilder, die im Gesundheitswesen erst entstehen.</p>
-      </li>
-      <li class="pillar">
-        <h3>Nachhaltiges Wachstum</h3>
-        <p>Wachstum zählt erst, wenn es bleibt. Wir messen Erfolg an Verweildauer und Zufriedenheit — auf beiden Seiten der Vermittlung.</p>
-      </li>
+    <ul class="quick rv" data-i18n-aria="quickLabel" aria-label="Schnellkontakt">
+      <li><a data-link="email" href="#kontakt"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg><span data-i18n="qMail">E-Mail</span></a></li>
+      <li><a data-link="linkedin" href="#kontakt"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 11v5"/><path d="M8 8v.01"/><path d="M12 16v-5"/><path d="M16 16v-3a2 2 0 0 0-4 0"/></svg>LinkedIn</a></li>
+      <li><a data-link="xing" href="#kontakt"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h7v7"/><path d="M10 14 21 3"/><path d="M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></svg>XING</a></li>
+      <li><a data-vcard href="#kontakt"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0"/><path d="M19 8v6"/><path d="M16 11h6"/></svg><span data-i18n="qSave">Kontakt speichern</span></a></li>
     </ul>
 
-    <section class="section rv">
-      <p class="section-label">Vision</p>
-      <h2>Ein Gesundheitswesen, das auch morgen besetzt ist</h2>
-      <p>
-        Österreichs Einrichtungen konkurrieren nicht mehr um Bewerbungen, sondern um Perspektiven.
-        Wer Pflegekräfte gewinnen will, muss erklären können, wie ein Berufsweg in zehn Jahren aussieht —
-        nicht nur, wie der Dienstplan im nächsten Quartal aufgeht.
-      </p>
-      <p>
-        Diese Verschiebung bestimmt unsere Ausrichtung. Wir entwickeln Okana-HR von einer
-        Vermittlungsagentur zu einem strategischen Partner, der Einrichtungen bei Personalplanung,
-        Anerkennung und Integration über den gesamten Zyklus begleitet.
-      </p>
-    </section>
+    <figure class="quote rv">
+      <blockquote><span data-i18n="quote">Das Gesundheitswesen braucht keine Sofortlösungen. Es braucht eine <em>Personalstrategie für die nächsten fünf bis zehn Jahre.</em></span></blockquote>
+      <figcaption>— Elvir Okanović</figcaption>
+    </figure>
 
     <section class="section rv">
-      <p class="section-label">Partnernetzwerk</p>
-      <h2>Ausbau mit Auswahl, nicht mit Tempo</h2>
-      <p>
-        Der Ausbau unseres Netzwerks österreichischer Gesundheitseinrichtungen — Kliniken, Pflege- und
-        Betreuungseinrichtungen, mobile Dienste — folgt einem einfachen Grundsatz: Wir gehen
-        Partnerschaften ein, die wir über Jahre tragen können.
-      </p>
-      <p>
-        Jede neue Zusammenarbeit beginnt mit einer Bedarfsanalyse vor Ort und endet nicht mit der
-        Unterschrift, sondern mit der Frage, wie die vermittelte Fachkraft nach zwölf Monaten dasteht.
-      </p>
-      <ul class="facts">
-        <li><dl><dt>Fokus</dt><dd>Pflege &amp; Gesundheitsberufe</dd></dl></li>
-        <li><dl><dt>Region</dt><dd>Österreich, bundesweit</dd></dl></li>
-        <li><dl><dt>Ansatz</dt><dd>Langfristige Partnerschaft</dd></dl></li>
+      <p class="section-label"><span data-i18n="s1label">Kernkompetenzen</span></p>
+      <h2><span data-i18n="s1h">Drei Hebel gegen den Fachkräftemangel</span></h2>
+      <p><span data-i18n="s1p">Ich löse nicht einzelne Besetzungen. Ich baue einen Prozess, der planbar, rechtssicher und wiederholbar ist.</span></p>
+      <ul class="pillars">
+        <li class="pillar feat">
+          <span class="badge"><span data-i18n="p1badge">01 · Pionierarbeit</span></span>
+          <h3><span data-i18n="p1h">Nostrifikation vor der Einreise</span></h3>
+          <p><span data-i18n="p1p">Als einer der Ersten am österreichischen Markt habe ich den vollständigen Anerkennungsprozess für ausländische Pflegediplome entwickelt, rechtlich abgesichert und erfolgreich umgesetzt — nach strengen österreichischen Standards und abgeschlossen, bevor die Fachkraft einreist.</span></p>
+          <ul class="ticks"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span data-i18n="p1ticks.0">Maximale Rechtssicherheit für Ihre Einrichtung</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span data-i18n="p1ticks.1">Schneller, legaler Weg zur Rot-Weiß-Rot-Karte</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span data-i18n="p1ticks.2">Ein neuer Standard am österreichischen HR-Markt</span></li></ul>
+        </li>
+        <li class="pillar">
+          <span class="num">02</span>
+          <h3><span data-i18n="p2h">Innovatives Recruiting-Modell</span></h3>
+          <p><span data-i18n="p2p">Strukturierte Auswahl trifft digitale Vorqualifizierung. Jede Fachkraft ist fachlich, sprachlich und persönlich geprüft, bevor sie Ihnen vorgestellt wird.</span></p>
+        </li>
+        <li class="pillar">
+          <span class="num">03</span>
+          <h3><span data-i18n="p3h">All-in-One-Onboarding</span></h3>
+          <p><span data-i18n="p3p">Sprachausbildung, Einreise, Ankommen, Integration: Bei uns ist das Teil der Vermittlung — nicht Ihre Aufgabe danach.</span></p>
+        </li>
       </ul>
     </section>
 
     <section class="section rv">
-      <p class="section-label">Innovation</p>
-      <h2>Neue Wege in der Personalgewinnung</h2>
-      <p>
-        Wir kombinieren strukturierte Auswahlverfahren mit digitaler Vorqualifizierung, begleiteter
-        Sprachausbildung und einem Onboarding, das Ankommen als Teil der Vermittlung versteht — nicht
-        als Aufgabe danach.
-      </p>
-      <p>
-        Innovation heißt hier nicht Technologie um ihrer selbst willen. Sie heißt: weniger Reibung für
-        Einrichtungen, mehr Verlässlichkeit für Fachkräfte, und Prozesse, die beide Seiten nachvollziehen können.
-      </p>
-      <div class="cta-row">
-        <a class="cta" href="https://okana-hr.at" target="_blank" rel="noopener">
-          Zusammenarbeit anfragen
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg>
-        </a>
+      <p class="section-label"><span data-i18n="s2label">Arbeitsweise</span></p>
+      <h2><span data-i18n="s2h">Qualität vor Tempo</span></h2>
+      <p><span data-i18n="s2p">Wir arbeiten ausschließlich mit Einrichtungen, die mehrjährige Partnerschaften eingehen wollen. Jede Zusammenarbeit beginnt mit einer Bedarfsanalyse vor Ort. Erfolg messen wir daran, wo die Fachkraft zwölf Monate nach Arbeitsbeginn steht.</span></p>
+      <ul class="facts">
+        <li><dl><dt><span data-i18n="f1t">Fokus</span></dt><dd><span data-i18n="f1d">Diplomierte Pflege &amp; Gesundheitsberufe</span></dd></dl></li>
+        <li><dl><dt><span data-i18n="f2t">Herkunft</span></dt><dd><span data-i18n="f2d">Westbalkan &amp; Drittstaaten</span></dd></dl></li>
+        <li><dl><dt><span data-i18n="f3t">Erfolgsmaßstab</span></dt><dd><span data-i18n="f3d">Verbleib nach 12 Monaten</span></dd></dl></li>
+      </ul>
+    </section>
+
+    <section class="section rv">
+      <p class="section-label"><span data-i18n="s3label">Werdegang</span></p>
+      <h2><span data-i18n="s3h">Konzern-Know-how. Regionale Nähe.</span></h2>
+      <ol class="timeline">
+        <li class="now">
+          <span class="tl-when"><span data-i18n="t1when">Heute</span></span>
+          <p class="tl-org">Okana-HR GmbH</p>
+          <p class="tl-role"><span data-i18n="t1role">Strategische Leitung</span></p>
+          <p class="tl-text"><span data-i18n="t1p">Systemische Gewinnung und Integration diplomierter Gesundheitsfachkräfte aus Drittstaaten — bundesweit.</span></p>
+        </li>
+        <li>
+          <span class="tl-when"><span data-i18n="t2when">Zuvor</span></span>
+          <p class="tl-org">Jobwave GmbH</p>
+          <p class="tl-role"><span data-i18n="t2role">Regional Business Partner · Steiermark &amp; Kärnten</span></p>
+          <p class="tl-text"><span data-i18n="t2p">Aufbau eines dichten B2B-Kundennetzwerks und tiefer Einblick in den konkreten Personalbedarf der südösterreichischen Wirtschaft.</span></p>
+        </li>
+        <li>
+          <span class="tl-when"><span data-i18n="t2when">Zuvor</span></span>
+          <p class="tl-org">ManpowerGroup Austria</p>
+          <p class="tl-role"><span data-i18n="t3role">Head of Sales · Österreich</span></p>
+          <p class="tl-text"><span data-i18n="t3p">Verantwortung für Vertriebsstrategie und große Key-Account-Verträge in der Arbeitskräfteüberlassung — in einer der größten HR-Gruppen der Welt.</span></p>
+        </li>
+      </ol>
+      <p class="note"><span data-i18n="note">Ihr Vorteil: Ich kenne beide Seiten — die Prozesslogik internationaler Personaldienstleister und den Alltag regionaler Einrichtungen.</span></p>
+    </section>
+
+    <section class="section rv" id="kontakt">
+      <div class="contact">
+        <p class="section-label"><span data-i18n="s4label">Zusammenarbeit</span></p>
+        <h2><span data-i18n="s4h">Lassen Sie uns über Ihre nächsten fünf Jahre sprechen.</span></h2>
+        <p><span data-i18n="s4p">Im Erstgespräch analysieren wir Ihren Personalbedarf und klären offen, ob eine langfristige Partnerschaft passt.</span></p>
+        <div class="cta-row">
+          <a class="cta" data-link="book" href="#kontakt"><span data-i18n="cta1">Gespräch vereinbaren</span> <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg></a>
+          <a class="cta-ghost" data-link="web" href="https://okana-hr.at"><span data-i18n="cta2">Zusammenarbeit anfragen</span></a>
+        </div>
+        <ul class="links">
+          <li><a data-link="web" href="https://okana-hr.at"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"/></svg><span><span data-i18n="lWeb">Website</span><small data-text="web">okana-hr.at</small></span><span class="chev">›</span></a></li>
+          <li><a data-link="email" href="#kontakt"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg><span><span data-i18n="lMail">E-Mail schreiben</span><small data-text="email"></small></span><span class="chev">›</span></a></li>
+          <li><a data-link="phone" href="#kontakt"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg><span><span data-i18n="lPhone">Anrufen</span><small data-text="phone"></small></span><span class="chev">›</span></a></li>
+          <li><a data-link="linkedin" href="#kontakt"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 11v5"/><path d="M8 8v.01"/><path d="M12 16v-5"/><path d="M16 16v-3a2 2 0 0 0-4 0"/></svg><span>LinkedIn<small><span data-i18n="lProfile">Profil ansehen</span></small></span><span class="chev">›</span></a></li>
+          <li><a data-link="xing" href="#kontakt"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h7v7"/><path d="M10 14 21 3"/><path d="M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></svg><span>XING<small><span data-i18n="lProfile">Profil ansehen</span></small></span><span class="chev">›</span></a></li>
+          <li><a data-vcard href="#kontakt"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0"/><path d="M19 8v6"/><path d="M16 11h6"/></svg><span><span data-i18n="qSave">Kontakt speichern</span><small><span data-i18n="lSaveSub">vCard für Ihr Adressbuch</span></small></span><span class="chev">›</span></a></li>
+        </ul>
       </div>
     </section>
 
     <footer class="footer rv">
-      <p>Elvir Okanović · Strategische Leitung · Okana-HR · Österreich</p>
+      <p>Elvir Okanović · <span data-i18n="title">Strategische Leitung</span> · Okana-HR GmbH · Graz, <span data-i18n="country">Österreich</span><br>
+      <a data-link="web" href="https://okana-hr.at"><span data-i18n="legal">Impressum &amp; Datenschutz</span></a></p>
     </footer>
 
   </main>
@@ -330,12 +458,328 @@
     <canvas id="gl" aria-hidden="true"></canvas>
     <img class="stage-fallback" id="fallbackImg" alt="Porträt von Elvir Okanović, Strategische Leitung bei Okana-HR">
     <div class="stage-meta">
-      <span><strong>Elvir Okanović</strong><span>Strategische Leitung</span></span>
-      <span>Okana-HR</span>
+      <span><strong>Elvir Okanović</strong><span data-i18n="stageRole">Strategische Leitung</span></span>
+      <span>Okana-HR · Graz</span>
     </div>
   </aside>
 
 </div>
+
+<nav class="sticky" id="sticky" data-i18n-aria="stickyLabel" aria-label="Kontakt">
+  <a class="cta" data-link="book" href="#kontakt"><span data-i18n="cta1">Gespräch vereinbaren</span> <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg></a>
+  <a class="icon-btn" data-vcard href="#kontakt" data-i18n-aria="qSave" aria-label="Kontakt speichern"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0"/><path d="M19 8v6"/><path d="M16 11h6"/></svg></a>
+</nav>
+
+<script>
+/* ======================================================================
+   KONTAKT-KONFIGURATION — nur hier anpassen (gilt fuer alle Sprachen,
+   alle Links und die vCard). Leere Werte ('') blenden Links aus.
+   ====================================================================== */
+var CONTACT = {
+  first:    'Elvir',
+  last:     'Okanović',
+  org:      'Okana-HR GmbH',
+  city:     'Graz',
+  web:      'https://okana-hr.at',
+  email:    'PLATZHALTER@okana-hr.at',                   /* TODO: echte E-Mail */
+  phone:    '',                                          /* TODO: z. B. '+43 316 000000' */
+  linkedin: 'https://www.linkedin.com/in/PLATZHALTER',   /* TODO */
+  xing:     'https://www.xing.com/profile/PLATZHALTER',  /* TODO */
+  booking:  ''   /* optional: Calendly/MS-Bookings-Link; sonst E-Mail-Anfrage */
+};
+
+/* Texte aller Sprachen. Deutsch = Primaersprache (Standard beim QR-Scan). */
+var I18N = {
+ "de": {
+  "lang": "de",
+  "title": "Strategische Leitung",
+  "region": "Steiermark",
+  "country": "Österreich",
+  "subject": "Erstgespräch – Personalstrategie Pflege",
+  "metaTitle": "Elvir Okanović — Strategische Leitung | Okana-HR GmbH",
+  "metaDesc": "Elvir Okanović, Strategische Leitung bei Okana-HR GmbH, Graz: langfristige Personalstrategien für Kliniken und Pflegeeinrichtungen in ganz Österreich – mit rechtssicherer Nostrifikation und All-in-One-Onboarding.",
+  "alt": "Porträt von Elvir Okanović, Strategische Leitung bei Okana-HR",
+  "stageRole": "Strategische Leitung",
+  "eyebrow": "Okana-HR GmbH · okana-hr.at",
+  "role": "Strategische Leitung — <em>Okana-HR GmbH</em>",
+  "loc": "Graz, Steiermark · österreichweit tätig",
+  "lead": "Ich bin kein klassischer Recruiter. Ich baue mit Kliniken, Pflegeheimen und Gesundheitseinrichtungen Personalstrukturen auf, die bleiben — von der Bedarfsanalyse bis zur Integration.",
+  "cta1": "Gespräch vereinbaren",
+  "ctaGhost": "Alle Kontaktwege",
+  "quickLabel": "Schnellkontakt",
+  "qMail": "E-Mail",
+  "qSave": "Kontakt speichern",
+  "quote": "Das Gesundheitswesen braucht keine Sofortlösungen. Es braucht eine <em>Personalstrategie für die nächsten fünf bis zehn Jahre.</em>",
+  "s1label": "Kernkompetenzen",
+  "s1h": "Drei Hebel gegen den Fachkräftemangel",
+  "s1p": "Ich löse nicht einzelne Besetzungen. Ich baue einen Prozess, der planbar, rechtssicher und wiederholbar ist.",
+  "p1badge": "01 · Pionierarbeit",
+  "p1h": "Nostrifikation vor der Einreise",
+  "p1p": "Als einer der Ersten am österreichischen Markt habe ich den vollständigen Anerkennungsprozess für ausländische Pflegediplome entwickelt, rechtlich abgesichert und erfolgreich umgesetzt — nach strengen österreichischen Standards und abgeschlossen, bevor die Fachkraft einreist.",
+  "p1ticks.0": "Maximale Rechtssicherheit für Ihre Einrichtung",
+  "p1ticks.1": "Schneller, legaler Weg zur Rot-Weiß-Rot-Karte",
+  "p1ticks.2": "Ein neuer Standard am österreichischen HR-Markt",
+  "p2h": "Innovatives Recruiting-Modell",
+  "p2p": "Strukturierte Auswahl trifft digitale Vorqualifizierung. Jede Fachkraft ist fachlich, sprachlich und persönlich geprüft, bevor sie Ihnen vorgestellt wird.",
+  "p3h": "All-in-One-Onboarding",
+  "p3p": "Sprachausbildung, Einreise, Ankommen, Integration: Bei uns ist das Teil der Vermittlung — nicht Ihre Aufgabe danach.",
+  "s2label": "Arbeitsweise",
+  "s2h": "Qualität vor Tempo",
+  "s2p": "Wir arbeiten ausschließlich mit Einrichtungen, die mehrjährige Partnerschaften eingehen wollen. Jede Zusammenarbeit beginnt mit einer Bedarfsanalyse vor Ort. Erfolg messen wir daran, wo die Fachkraft zwölf Monate nach Arbeitsbeginn steht.",
+  "f1t": "Fokus",
+  "f1d": "Diplomierte Pflege &amp; Gesundheitsberufe",
+  "f2t": "Herkunft",
+  "f2d": "Westbalkan &amp; Drittstaaten",
+  "f3t": "Erfolgsmaßstab",
+  "f3d": "Verbleib nach 12 Monaten",
+  "s3label": "Werdegang",
+  "s3h": "Konzern-Know-how. Regionale Nähe.",
+  "t1when": "Heute",
+  "t1role": "Strategische Leitung",
+  "t1p": "Systemische Gewinnung und Integration diplomierter Gesundheitsfachkräfte aus Drittstaaten — bundesweit.",
+  "t2when": "Zuvor",
+  "t2role": "Regional Business Partner · Steiermark &amp; Kärnten",
+  "t2p": "Aufbau eines dichten B2B-Kundennetzwerks und tiefer Einblick in den konkreten Personalbedarf der südösterreichischen Wirtschaft.",
+  "t3role": "Head of Sales · Österreich",
+  "t3p": "Verantwortung für Vertriebsstrategie und große Key-Account-Verträge in der Arbeitskräfteüberlassung — in einer der größten HR-Gruppen der Welt.",
+  "note": "Ihr Vorteil: Ich kenne beide Seiten — die Prozesslogik internationaler Personaldienstleister und den Alltag regionaler Einrichtungen.",
+  "s4label": "Zusammenarbeit",
+  "s4h": "Lassen Sie uns über Ihre nächsten fünf Jahre sprechen.",
+  "s4p": "Im Erstgespräch analysieren wir Ihren Personalbedarf und klären offen, ob eine langfristige Partnerschaft passt.",
+  "cta2": "Zusammenarbeit anfragen",
+  "lWeb": "Website",
+  "lMail": "E-Mail schreiben",
+  "lPhone": "Anrufen",
+  "lProfile": "Profil ansehen",
+  "lSaveSub": "vCard für Ihr Adressbuch",
+  "legal": "Impressum &amp; Datenschutz",
+  "stickyLabel": "Kontakt"
+ },
+ "en": {
+  "lang": "en",
+  "title": "Strategic Director",
+  "region": "Styria",
+  "country": "Austria",
+  "subject": "Initial meeting – healthcare workforce strategy",
+  "metaTitle": "Elvir Okanović — Strategic Director | Okana-HR GmbH",
+  "metaDesc": "Elvir Okanović, Strategic Director at Okana-HR GmbH, Graz: long-term workforce strategies for hospitals and care facilities across Austria – with legally secure diploma recognition and all-in-one onboarding.",
+  "alt": "Portrait of Elvir Okanović, Strategic Director at Okana-HR",
+  "stageRole": "Strategic Director",
+  "eyebrow": "Okana-HR GmbH · okana-hr.at",
+  "role": "Strategic Director — <em>Okana-HR GmbH</em>",
+  "loc": "Graz, Styria · active across Austria",
+  "lead": "I am not a classic recruiter. Together with hospitals, nursing homes and healthcare providers, I build workforce structures that last — from needs analysis to integration.",
+  "cta1": "Book a meeting",
+  "ctaGhost": "All contact options",
+  "quickLabel": "Quick contact",
+  "qMail": "Email",
+  "qSave": "Save contact",
+  "quote": "Healthcare does not need quick fixes. It needs a <em>workforce strategy for the next five to ten years.</em>",
+  "s1label": "Core expertise",
+  "s1h": "Three levers against the skills shortage",
+  "s1p": "I don't fill individual vacancies. I build a process that is predictable, legally secure and repeatable.",
+  "p1badge": "01 · Pioneering work",
+  "p1h": "Recognition before entry",
+  "p1p": "As one of the first in the Austrian market, I developed, legally secured and successfully implemented the complete recognition process for foreign nursing diplomas — to strict Austrian standards and completed before the professional enters the country.",
+  "p1ticks.0": "Maximum legal certainty for your facility",
+  "p1ticks.1": "A fast, legal route to the Red-White-Red Card",
+  "p1ticks.2": "A new standard in the Austrian HR market",
+  "p2h": "Innovative recruiting model",
+  "p2p": "Structured selection meets digital pre-qualification. Every candidate is vetted professionally, linguistically and personally before being introduced to you.",
+  "p3h": "All-in-one onboarding",
+  "p3p": "Language training, relocation, arrival, integration: with us, this is part of the placement — not your job afterwards.",
+  "s2label": "How we work",
+  "s2h": "Quality over speed",
+  "s2p": "We work exclusively with facilities that want multi-year partnerships. Every engagement starts with an on-site needs analysis. We measure success by where the professional stands twelve months after starting work.",
+  "f1t": "Focus",
+  "f1d": "Registered nurses &amp; health professions",
+  "f2t": "Origin",
+  "f2d": "Western Balkans &amp; third countries",
+  "f3t": "Success metric",
+  "f3d": "Retention after 12 months",
+  "s3label": "Track record",
+  "s3h": "Corporate know-how. Regional proximity.",
+  "t1when": "Today",
+  "t1role": "Strategic Director",
+  "t1p": "Systematic recruitment and integration of qualified healthcare professionals from third countries — nationwide.",
+  "t2when": "Previously",
+  "t2role": "Regional Business Partner · Styria &amp; Carinthia",
+  "t2p": "Built a dense B2B client network and gained deep insight into the concrete staffing needs of southern Austria's economy.",
+  "t3role": "Head of Sales · Austria",
+  "t3p": "Responsible for sales strategy and major key-account contracts in staff leasing — within one of the world's largest HR groups.",
+  "note": "Your advantage: I know both sides — the process logic of international staffing providers and the daily reality of regional facilities.",
+  "s4label": "Partnership",
+  "s4h": "Let's talk about your next five years.",
+  "s4p": "In an initial meeting, we analyse your staffing needs and openly assess whether a long-term partnership is the right fit.",
+  "cta2": "Request a partnership",
+  "lWeb": "Website",
+  "lMail": "Send an email",
+  "lPhone": "Call",
+  "lProfile": "View profile",
+  "lSaveSub": "vCard for your address book",
+  "legal": "Legal notice &amp; privacy",
+  "stickyLabel": "Contact"
+ },
+ "sr": {
+  "lang": "sr-Latn",
+  "title": "Strateški rukovodilac",
+  "region": "Štajerska",
+  "country": "Austrija",
+  "subject": "Prvi razgovor – strategija zapošljavanja u zdravstvu",
+  "metaTitle": "Elvir Okanović — Strateški rukovodilac | Okana-HR GmbH",
+  "metaDesc": "Elvir Okanović, strateški rukovodilac u Okana-HR GmbH, Grac: dugoročne strategije zapošljavanja za klinike i domove za stare širom Austrije – uz pravno sigurnu nostrifikaciju i All-in-One onboarding.",
+  "alt": "Portret Elvira Okanovića, strateškog rukovodioca u Okana-HR",
+  "stageRole": "Strateški rukovodilac",
+  "eyebrow": "Okana-HR GmbH · okana-hr.at",
+  "role": "Strateški rukovodilac — <em>Okana-HR GmbH</em>",
+  "loc": "Grac, Štajerska · aktivan širom Austrije",
+  "lead": "Nisam klasičan regruter. Sa klinikama, domovima za stare i zdravstvenim ustanovama gradim kadrovske strukture koje ostaju — od analize potreba do integracije.",
+  "cta1": "Zakažite razgovor",
+  "ctaGhost": "Svi kontakti",
+  "quickLabel": "Brzi kontakt",
+  "qMail": "E-mail",
+  "qSave": "Sačuvaj kontakt",
+  "quote": "Zdravstvu ne trebaju instant rešenja. Potrebna mu je <em>kadrovska strategija za narednih pet do deset godina.</em>",
+  "s1label": "Ključne kompetencije",
+  "s1h": "Tri poluge protiv deficita radne snage",
+  "s1p": "Ne rešavam pojedinačna popunjavanja mesta. Gradim proces koji je planski, pravno siguran i ponovljiv.",
+  "p1badge": "01 · Pionirski rad",
+  "p1h": "Nostrifikacija pre ulaska u zemlju",
+  "p1p": "Kao jedan od prvih na austrijskom tržištu razvio sam, pravno osigurao i uspešno sproveo kompletan proces priznavanja inostranih diploma medicinskog osoblja — po strogim austrijskim standardima i završen pre nego što kandidat uđe u zemlju.",
+  "p1ticks.0": "Maksimalna pravna sigurnost za vašu ustanovu",
+  "p1ticks.1": "Brz i legalan put do Crveno-belo-crvene karte",
+  "p1ticks.2": "Novi standard na austrijskom HR tržištu",
+  "p2h": "Inovativan model regrutacije",
+  "p2p": "Strukturirana selekcija spojena sa digitalnom predkvalifikacijom. Svaki kandidat je stručno, jezički i lično proveren pre nego što vam bude predstavljen.",
+  "p3h": "All-in-One onboarding",
+  "p3p": "Jezička obuka, dolazak, prilagođavanje, integracija: kod nas je to deo posredovanja — a ne vaš zadatak za kasnije.",
+  "s2label": "Način rada",
+  "s2h": "Kvalitet ispred brzine",
+  "s2p": "Sarađujemo isključivo sa ustanovama koje su spremne za višegodišnja partnerstva. Svaka saradnja počinje analizom potreba na terenu. Uspeh merimo time gde se radnik nalazi dvanaest meseci nakon zaposlenja.",
+  "f1t": "Fokus",
+  "f1d": "Diplomirano medicinsko osoblje &amp; zdravstvene profesije",
+  "f2t": "Poreklo",
+  "f2d": "Zapadni Balkan &amp; treće zemlje",
+  "f3t": "Mera uspeha",
+  "f3d": "Zadržavanje nakon 12 meseci",
+  "s3label": "Radna biografija",
+  "s3h": "Korporativno znanje. Regionalna blizina.",
+  "t1when": "Danas",
+  "t1role": "Strateški rukovodilac",
+  "t1p": "Sistemsko zapošljavanje i integracija diplomiranog medicinskog osoblja iz trećih zemalja — širom Austrije.",
+  "t2when": "Ranije",
+  "t2role": "Regional Business Partner · Štajerska &amp; Koruška",
+  "t2p": "Izgradnja guste mreže B2B klijenata i dubok uvid u konkretne kadrovske potrebe privrede na jugu Austrije.",
+  "t3role": "Head of Sales · Austrija",
+  "t3p": "Odgovornost za prodajnu strategiju i velike Key Account ugovore u ustupanju radne snage — u jednoj od najvećih HR grupacija na svetu.",
+  "note": "Vaša prednost: poznajem obe strane — procesnu logiku međunarodnih HR kompanija i svakodnevicu regionalnih ustanova.",
+  "s4label": "Saradnja",
+  "s4h": "Razgovarajmo o vaših narednih pet godina.",
+  "s4p": "U prvom razgovoru analiziramo vaše kadrovske potrebe i otvoreno procenjujemo da li je dugoročno partnerstvo pravi izbor.",
+  "cta2": "Zatražite saradnju",
+  "lWeb": "Veb-sajt",
+  "lMail": "Pošaljite e-mail",
+  "lPhone": "Pozovite",
+  "lProfile": "Pogledajte profil",
+  "lSaveSub": "vCard za vaš imenik",
+  "legal": "Impresum &amp; zaštita podataka",
+  "stickyLabel": "Kontakt"
+ }
+};
+var LANGS = ['de','en','sr'], DEFAULT_LANG = 'de';
+
+(function(){
+  function each(sel, fn){ Array.prototype.forEach.call(document.querySelectorAll(sel), fn); }
+  var metaDesc = document.querySelector('meta[name="description"]');
+  var ogT = document.querySelector('meta[property="og:title"]');
+  var ogD = document.querySelector('meta[property="og:description"]');
+  var img = document.getElementById('fallbackImg');
+  var panel = document.querySelector('.panel');
+
+  function applyLinks(t){
+    var mail = CONTACT.email ? 'mailto:' + CONTACT.email + '?subject=' + encodeURIComponent(t.subject) : '';
+    var map = {
+      web: CONTACT.web, email: mail,
+      phone: CONTACT.phone ? 'tel:' + CONTACT.phone.replace(/[^\d+]/g,'') : '',
+      linkedin: CONTACT.linkedin, xing: CONTACT.xing, book: CONTACT.booking || mail
+    };
+    each('[data-link]', function(a){
+      var v = map[a.getAttribute('data-link')];
+      if (!v){ (a.closest('li') || a).hidden = true; return; }
+      a.href = v;
+      if (/^https?:/.test(v)){ a.target = '_blank'; a.rel = 'noopener'; } else { a.removeAttribute('target'); }
+    });
+    each('[data-text]', function(el){
+      var v = CONTACT[el.getAttribute('data-text')];
+      if (v) el.textContent = v.replace(/^https?:\/\/(www\.)?/,'');
+    });
+    var v = ['BEGIN:VCARD','VERSION:3.0',
+      'N:' + CONTACT.last + ';' + CONTACT.first + ';;;',
+      'FN:' + CONTACT.first + ' ' + CONTACT.last, 'ORG:' + CONTACT.org, 'TITLE:' + t.title,
+      CONTACT.email ? 'EMAIL;TYPE=INTERNET,WORK:' + CONTACT.email : '',
+      CONTACT.phone ? 'TEL;TYPE=WORK,VOICE:' + CONTACT.phone : '',
+      'URL:' + CONTACT.web,
+      CONTACT.linkedin ? 'X-SOCIALPROFILE;TYPE=linkedin:' + CONTACT.linkedin : '',
+      'ADR;TYPE=WORK:;;;' + CONTACT.city + ';' + t.region + ';;' + t.country,
+      'END:VCARD'].filter(Boolean).join('\r\n');
+    var href = 'data:text/vcard;charset=utf-8,' + encodeURIComponent(v);
+    each('[data-vcard]', function(a){ a.href = href; a.setAttribute('download', 'Elvir-Okanovic.vcf'); });
+  }
+
+  function setLang(lang, fromUser){
+    if (LANGS.indexOf(lang) < 0) lang = DEFAULT_LANG;
+    var t = I18N[lang];
+    function render(){
+      document.documentElement.lang = t.lang;
+      document.title = t.metaTitle;
+      if (metaDesc) metaDesc.content = t.metaDesc;
+      if (ogT) ogT.content = t.metaTitle;
+      if (ogD) ogD.content = t.metaDesc;
+      if (img) img.alt = t.alt;
+      each('[data-i18n]', function(el){ var v = t[el.getAttribute('data-i18n')]; if (v != null) el.innerHTML = v; });
+      each('[data-i18n-aria]', function(el){ var v = t[el.getAttribute('data-i18n-aria')]; if (v != null) el.setAttribute('aria-label', v); });
+      each('.lang button', function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-lang') === lang ? 'true' : 'false'); });
+      applyLinks(t);
+    }
+    if (fromUser && panel && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      panel.classList.add('swap');
+      setTimeout(function(){ render(); panel.classList.remove('swap'); }, 200);
+    } else { render(); }
+
+    if (fromUser){
+      try{ localStorage.setItem('okana-lang', lang); }catch(e){}
+      try{
+        var u = new URL(location.href);
+        if (lang === DEFAULT_LANG) u.searchParams['delete']('lang'); else u.searchParams.set('lang', lang);
+        history.replaceState(null, '', u.toString());
+      }catch(e){}
+    }
+  }
+
+  /* Reihenfolge: ?lang=en|sr in der URL  >  zuletzt gewaehlte Sprache  >  Deutsch */
+  var initial = DEFAULT_LANG;
+  try{
+    var q = new URLSearchParams(location.search).get('lang');
+    var saved = null; try{ saved = localStorage.getItem('okana-lang'); }catch(e){}
+    if (q && LANGS.indexOf(q) > -1) initial = q;
+    else if (saved && LANGS.indexOf(saved) > -1) initial = saved;
+  }catch(e){}
+  setLang(initial, false);
+
+  each('.lang button', function(b){
+    b.addEventListener('click', function(){ setLang(b.getAttribute('data-lang'), true); });
+  });
+
+  /* Sticky-Bar: erscheint nach dem Hero-CTA, verschwindet im Kontaktbereich */
+  var bar = document.getElementById('sticky'), hero = document.getElementById('heroCta'), kontakt = document.getElementById('kontakt');
+  if (bar && hero && kontakt && 'IntersectionObserver' in window){
+    var heroOut = false, contactIn = false;
+    function upd(){ bar.classList.toggle('show', heroOut && !contactIn); }
+    new IntersectionObserver(function(e){ heroOut = !e[0].isIntersecting && e[0].boundingClientRect.top < 0; upd(); }).observe(hero);
+    new IntersectionObserver(function(e){ contactIn = e[0].isIntersecting; upd(); }, { rootMargin:'0px 0px -20% 0px' }).observe(kontakt);
+  }
+})();
+</script>
 
 <!-- ============ Three.js: jsDelivr (npm, stabil) + unpkg Fallback ============ -->
 <script>
@@ -552,7 +996,7 @@
   var WORDS = [
     { text:'VISION',    outline:false, x:-0.62, y: 0.46, z:-3.2, rot: 0.05, op:0.115, sc:1.55 },
     { text:'STRATEGIE', outline:true,  x: 0.58, y: 0.10, z:-5.0, rot:-0.07, op:0.150, sc:1.95 },
-    { text:'WACHSTUM',  outline:false, x:-0.50, y:-0.42, z:-6.8, rot: 0.06, op:0.095, sc:2.15 },
+    { text:'INTEGRATION',  outline:false, x:-0.50, y:-0.42, z:-6.8, rot: 0.06, op:0.095, sc:2.15 },
     { text:'ZUKUNFT',   outline:true,  x: 0.46, y:-0.66, z:-8.6, rot:-0.04, op:0.130, sc:1.75 }
   ];
 
