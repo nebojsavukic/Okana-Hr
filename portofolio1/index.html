@@ -484,8 +484,8 @@ var CONTACT = {
   web:      'https://okana-hr.at',
   email:    'office@okana-hr.at',
   phone:    '+43 660 8995419',
-  linkedin: '',   /* TODO: LinkedIn-Profil-URL eintragen */
-  xing:     '',   /* TODO: XING-Profil-URL eintragen */
+  linkedin: 'https://www.linkedin.com/search/results/people/?keywords=Elvir%20Okanovi%C4%87',   /* vorlaeufig Suche – spaeter durch Profil-URL ersetzen */
+  xing:     'https://www.xing.com/search/members?keywords=Elvir%20Okanovi%C4%87',   /* vorlaeufig Suche – spaeter durch Profil-URL ersetzen */
   booking:  ''   /* optional: Calendly/MS-Bookings-Link; sonst E-Mail-Anfrage */
 };
 
@@ -720,7 +720,7 @@ var LANGS = ['de','en','sr'], DEFAULT_LANG = 'de';
       CONTACT.email ? 'EMAIL;TYPE=INTERNET,WORK:' + CONTACT.email : '',
       CONTACT.phone ? 'TEL;TYPE=WORK,VOICE:' + CONTACT.phone : '',
       'URL:' + CONTACT.web,
-      CONTACT.linkedin ? 'X-SOCIALPROFILE;TYPE=linkedin:' + CONTACT.linkedin : '',
+      /\/in\//.test(CONTACT.linkedin) ? 'X-SOCIALPROFILE;TYPE=linkedin:' + CONTACT.linkedin : '',
       'ADR;TYPE=WORK:;;;' + CONTACT.city + ';' + t.region + ';;' + t.country,
       'END:VCARD'].filter(Boolean).join('\r\n');
     var href = 'data:text/vcard;charset=utf-8,' + encodeURIComponent(v);
