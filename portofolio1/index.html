@@ -256,6 +256,18 @@
   .ticks li{display:flex;gap:10px;align-items:flex-start;font-size:15px;font-weight:500;line-height:1.45}
   .ticks svg{flex:none;margin-top:3px;color:#BAE6FD}
 
+  /* ---------- Auszeichnung ---------- */
+  .award{margin:26px 0 0;border-radius:20px;overflow:hidden;background:#fff;border:1px solid var(--slate-200);box-shadow:0 18px 44px rgba(15,23,42,.08)}
+  .award a.award-img{display:block;position:relative;background:#EAF2FA}
+  .award img{display:block;width:100%;height:auto}
+  .award a.award-img::after{content:"⤢";position:absolute;right:12px;bottom:12px;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.9);color:var(--accent);display:grid;place-items:center;font-size:17px;font-weight:700;box-shadow:0 4px 12px rgba(15,23,42,.12)}
+  .award-body{padding:20px 22px 22px}
+  .award-kicker{display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border-radius:999px;background:linear-gradient(135deg,#FEF3C7,#FDE68A);color:#92400E;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+  .award h3{margin:12px 0 6px;font-size:20px;line-height:1.25}
+  .award p{margin:0;font-size:15.5px;color:var(--slate-700)}
+  .award .award-cap{margin-top:10px;font-size:13px;color:var(--slate-500,#64748b)}
+  .tl-award{display:inline-block;margin:6px 0 2px;padding:3px 10px;border-radius:999px;background:#FEF3C7;color:#92400E;font-size:12.5px;font-weight:700}
+
   /* ---------- Werdegang ---------- */
   .timeline{list-style:none;margin:30px 0 0;padding:0;position:relative}
   .timeline::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--slate-200);border-radius:2px}
@@ -402,6 +414,20 @@
       </ul>
     </section>
 
+    <section class="section rv" id="auszeichnung">
+      <p class="section-label"><span data-i18n="awlabel">Auszeichnung</span></p>
+      <h2><span data-i18n="awh">Ergebnisse, die international gesehen werden</span></h2>
+      <figure class="award">
+        <a class="award-img" href="award-full.jpg" target="_blank" rel="noopener" data-i18n-aria="awzoom" aria-label="Bild vergrößern"><img src="award.webp" width="1100" height="794" loading="lazy" decoding="async" alt="ManpowerGroup Power Award 2020 – Glasskulptur und Glückwunschschreiben" data-i18n-alt="awalt"></a>
+        <figcaption class="award-body">
+          <span class="award-kicker">🏆 <span data-i18n="awkicker">Power Award 2020</span></span>
+          <h3>ManpowerGroup Power Award 2020</h3>
+          <p><span data-i18n="awp">Ausgezeichnet für das stärkste Wachstum und den höchsten Gewinn des Jahres.</span></p>
+          <p class="award-cap"><span data-i18n="awcap">Glasskulptur von VéVé Glass, Venedig, mit persönlichem Glückwunschschreiben von Jonas Prising, Chairman &amp; CEO der ManpowerGroup.</span></p>
+        </figcaption>
+      </figure>
+    </section>
+
     <section class="section rv">
       <p class="section-label"><span data-i18n="s3label">Werdegang</span></p>
       <h2><span data-i18n="s3h">Konzern-Know-how. Regionale Nähe.</span></h2>
@@ -421,6 +447,7 @@
         <li>
           <span class="tl-when"><span data-i18n="t2when">Zuvor</span></span>
           <p class="tl-org">ManpowerGroup Austria</p>
+          <span class="tl-award">🏆 Power Award 2020</span>
           <p class="tl-role"><span data-i18n="t3role">Head of Sales · Österreich</span></p>
           <p class="tl-text"><span data-i18n="t3p">Verantwortung für Vertriebsstrategie und große Key-Account-Verträge in der Arbeitskräfteüberlassung — in einer der größten HR-Gruppen der Welt.</span></p>
         </li>
@@ -484,8 +511,8 @@ var CONTACT = {
   web:      'https://okana-hr.at',
   email:    'office@okana-hr.at',
   phone:    '+43 660 8995419',
-  linkedin: 'https://www.linkedin.com/search/results/people/?keywords=Elvir%20Okanovi%C4%87',   /* vorlaeufig Suche – spaeter durch Profil-URL ersetzen */
-  xing:     'https://www.xing.com/search/members?keywords=Elvir%20Okanovi%C4%87',   /* vorlaeufig Suche – spaeter durch Profil-URL ersetzen */
+  linkedin: '',   /* ausgeblendet – bei Bedarf Profil-URL eintragen */
+  xing:     '',   /* ausgeblendet – bei Bedarf Profil-URL eintragen */
   booking:  ''   /* optional: Calendly/MS-Bookings-Link; sonst E-Mail-Anfrage */
 };
 
@@ -543,6 +570,13 @@ var I18N = {
   "t2p": "Aufbau eines dichten B2B-Kundennetzwerks und tiefer Einblick in den konkreten Personalbedarf der südösterreichischen Wirtschaft.",
   "t3role": "Head of Sales · Österreich",
   "t3p": "Verantwortung für Vertriebsstrategie und große Key-Account-Verträge in der Arbeitskräfteüberlassung — in einer der größten HR-Gruppen der Welt.",
+  "awlabel": "Auszeichnung",
+  "awh": "Ergebnisse, die international gesehen werden",
+  "awkicker": "Power Award 2020",
+  "awp": "Ausgezeichnet für das stärkste Wachstum und den höchsten Gewinn des Jahres.",
+  "awcap": "Glasskulptur von VéVé Glass, Venedig, mit persönlichem Glückwunschschreiben von Jonas Prising, Chairman & CEO der ManpowerGroup.",
+  "awzoom": "Bild vergrößern",
+  "awalt": "ManpowerGroup Power Award 2020 – Glasskulptur und Glückwunschschreiben",
   "note": "Ihr Vorteil: Ich kenne beide Seiten — die Prozesslogik internationaler Personaldienstleister und den Alltag regionaler Einrichtungen.",
   "s4label": "Zusammenarbeit",
   "s4h": "Lassen Sie uns über Ihre nächsten fünf Jahre sprechen.",
@@ -608,6 +642,13 @@ var I18N = {
   "t2p": "Built a dense B2B client network and gained deep insight into the concrete staffing needs of southern Austria's economy.",
   "t3role": "Head of Sales · Austria",
   "t3p": "Responsible for sales strategy and major key-account contracts in staff leasing — within one of the world's largest HR groups.",
+  "awlabel": "Award",
+  "awh": "Results recognised internationally",
+  "awkicker": "Power Award 2020",
+  "awp": "Awarded for the strongest growth and highest profit of the year.",
+  "awcap": "Glass sculpture by VéVé Glass, Venice, with a personal letter of congratulations from Jonas Prising, Chairman & CEO of ManpowerGroup.",
+  "awzoom": "Enlarge image",
+  "awalt": "ManpowerGroup Power Award 2020 – glass sculpture and letter of congratulations",
   "note": "Your advantage: I know both sides — the process logic of international staffing providers and the daily reality of regional facilities.",
   "s4label": "Partnership",
   "s4h": "Let's talk about your next five years.",
@@ -673,6 +714,13 @@ var I18N = {
   "t2p": "Izgradnja guste mreže B2B klijenata i dubok uvid u konkretne kadrovske potrebe privrede na jugu Austrije.",
   "t3role": "Head of Sales · Austrija",
   "t3p": "Odgovornost za prodajnu strategiju i velike Key Account ugovore u ustupanju radne snage — u jednoj od najvećih HR grupacija na svetu.",
+  "awlabel": "Nagrada",
+  "awh": "Rezultati prepoznati na međunarodnom nivou",
+  "awkicker": "Power Award 2020",
+  "awp": "Nagrada za najveći rast i najveći profit u godini.",
+  "awcap": "Staklena skulptura VéVé Glass iz Venecije, uz lično pismo čestitke Jonasa Prisinga, predsednika i CEO-a ManpowerGroup-a.",
+  "awzoom": "Uvećaj sliku",
+  "awalt": "ManpowerGroup Power Award 2020 – staklena skulptura i pismo čestitke",
   "note": "Vaša prednost: poznajem obe strane — procesnu logiku međunarodnih HR kompanija i svakodnevicu regionalnih ustanova.",
   "s4label": "Saradnja",
   "s4h": "Razgovarajmo o vaših narednih pet godina.",
@@ -739,6 +787,7 @@ var LANGS = ['de','en','sr'], DEFAULT_LANG = 'de';
       if (img) img.alt = t.alt;
       each('[data-i18n]', function(el){ var v = t[el.getAttribute('data-i18n')]; if (v != null) el.innerHTML = v; });
       each('[data-i18n-aria]', function(el){ var v = t[el.getAttribute('data-i18n-aria')]; if (v != null) el.setAttribute('aria-label', v); });
+      each('[data-i18n-alt]', function(el){ var v = t[el.getAttribute('data-i18n-alt')]; if (v != null) el.setAttribute('alt', v); });
       each('.lang button', function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-lang') === lang ? 'true' : 'false'); });
       applyLinks(t);
     }
